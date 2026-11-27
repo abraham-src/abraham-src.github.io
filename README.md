@@ -6,7 +6,7 @@ Mi portafolio web personal. Reúne mis proyectos de IoT y bases de datos, mi exp
 
 ## Sobre mí
 
-Soy Técnico en Programación y estudio Ingeniería en Sistemas Computacionales. Busco roles remotos o híbridos en Soporte Técnico TI, Ventas Tech (SDR), Customer Success o Desarrollo Junior.
+Desarrollador Full-Stack Jr (TypeScript, React, Next.js, Node.js, SQL). Técnico en Programación y estudiante de Ingeniería en Sistemas Computacionales. Busco roles de desarrollo junior, remotos o híbridos.
 
 ## Qué incluye el sitio
 
