@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carlos Torres · Desarrollador Full-Stack Jr</title>
-<meta name="description" content="Desarrollador Full-Stack Jr. TypeScript, React, Next.js, Node.js y SQL. Fundador de Nexo Digital MX. Disponible para trabajo remoto o híbrido en CDMX y Edomex.">
+<title>Carlos Torres · Desarrollador de Software · Datos · Ventas y Negocios</title>
+<meta name="description" content="Carlos Abraham Torres Alvarez: desarrollador de software (TypeScript, React, Node.js, Java, SQL), fundador de Nexo Digital MX, con experiencia en ventas y eventos corporativos internacionales.">
 <meta name="theme-color" content="#06070b">
 <link rel="canonical" href="https://abraham-src.github.io/">
 <!-- Vista previa al compartir en LinkedIn, WhatsApp y otras redes -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abraham-src.github.io/">
-<meta property="og:title" content="Carlos Torres · Desarrollador Full-Stack Jr">
-<meta property="og:description" content="TypeScript · React · Next.js · Node.js · SQL. Proyectos reales, desde plataformas de monitoreo urbano hasta sistemas de cobranza.">
+<meta property="og:title" content="Carlos Torres · Desarrollador de Software · Ventas y Negocios">
+<meta property="og:description" content="Software, bases de datos, ventas y negocios. Fundador de Nexo Digital MX, reconocimiento institucional y proyectos en HACKATEC e InnovaTecNM.">
 <meta property="og:image" content="https://abraham-src.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
@@ -157,14 +157,15 @@ h2{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.05;letter-spacing:-.035em;ma
 
 /* ---------- Proyectos (bento) ---------- */
 .bento{display:grid;gap:1.1rem}
-@media(min-width:900px){.bento{grid-template-columns:repeat(6,1fr)}.span4{grid-column:span 4}.span3{grid-column:span 3}.span2{grid-column:span 2}}
+@media(min-width:900px){.bento{grid-template-columns:repeat(6,1fr);align-items:start}.span4{grid-column:span 4}.span3{grid-column:span 3}.span2{grid-column:span 2}}
 .card{position:relative;border-radius:var(--r);border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012));
   overflow:hidden;transition:border-color .3s,transform .5s var(--ease);isolation:isolate}
 .card::after{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .4s;
   background:radial-gradient(420px circle at var(--x,50%) var(--y,50%),rgba(56,189,248,.12),transparent 50%)}
 .card:hover{border-color:var(--line2)}
 .card:hover::after{opacity:1}
-.card .body{padding:1.6rem 1.6rem 1.7rem;display:flex;flex-direction:column;gap:.75rem;height:100%}
+.bento .card{display:flex;flex-direction:column}
+.card .body{padding:1.6rem 1.6rem 1.7rem;display:flex;flex-direction:column;gap:.75rem;flex:1}
 .where{font:400 .76rem var(--mono);color:var(--sky)}
 .card h3{margin:0;font-size:1.35rem;letter-spacing:-.02em;line-height:1.2}
 .card p{margin:0;color:var(--muted);font-size:.95rem}
@@ -239,6 +240,55 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   background:#0f1020;border:1px solid rgba(167,139,250,.5);padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;transition:opacity .25s,transform .25s}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+/* ---------- Cifras ---------- */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--line);margin-top:-1rem}
+@media(min-width:860px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:rgba(9,10,16,.92);padding:1.6rem 1.4rem}
+.stat b{display:block;font:800 clamp(2.2rem,4.5vw,3rem)/1 var(--sans);letter-spacing:-.04em}
+.stat span{display:block;margin-top:.55rem;color:var(--muted);font-size:.9rem;line-height:1.4}
+
+/* ---------- Qué aporto ---------- */
+.values{display:grid;gap:1.1rem}
+@media(min-width:760px){.values{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1060px){.values{grid-template-columns:repeat(4,1fr)}}
+.values>*{min-width:0}
+.value{padding:1.6rem}
+.value .ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:1.1rem;
+  background:linear-gradient(135deg,rgba(56,189,248,.18),rgba(167,139,250,.18));border:1px solid var(--line2)}
+.value .ico svg{width:22px;height:22px;stroke:#e9e9f5}
+.value h3{margin:0 0 .5rem;font-size:1.12rem;letter-spacing:-.01em}
+.value p{margin:0 0 .9rem;color:var(--muted);font-size:.93rem}
+.value ul{margin:0;padding:0;list-style:none;display:grid;gap:.35rem;font-size:.88rem;color:#c7c9d6}
+.value li{display:flex;gap:.55rem}
+.value li::before{content:"→";color:var(--sky);font-family:var(--mono)}
+
+/* ---------- Caso completo de proyecto ---------- */
+.case{margin-top:.4rem;border-top:1px solid var(--line);padding-top:.8rem}
+.case summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:.5rem;font:500 .85rem var(--mono);color:var(--sky)}
+.case summary::-webkit-details-marker{display:none}
+.case summary::after{content:"+";display:grid;place-items:center;width:20px;height:20px;border-radius:6px;border:1px solid var(--line2);transition:transform .3s var(--ease)}
+.case[open] summary::after{transform:rotate(45deg)}
+.case .grid3{display:grid;gap:1rem;margin-top:1rem;animation:open .5s var(--ease)}
+@keyframes open{from{opacity:0;transform:translateY(-6px)}}
+.case h4{margin:0 0 .35rem;font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.case ul{margin:0;padding-left:1.1rem;color:#c7c9d6;font-size:.9rem;display:grid;gap:.3rem}
+.case li::marker{color:var(--violet)}
+
+/* ---------- Logros ---------- */
+.awards{display:grid;gap:1.1rem}
+@media(min-width:760px){.awards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1060px){.awards{grid-template-columns:repeat(3,1fr)}}
+.awards>*{min-width:0}
+.award{padding:1.5rem;display:flex;gap:1rem;align-items:flex-start}
+.award .medal{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:1.2rem;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.18),rgba(167,139,250,.15));border:1px solid rgba(167,139,250,.45);box-shadow:0 0 30px -8px rgba(167,139,250,.6)}
+.award h3{margin:0 0 .2rem;font-size:1.02rem;line-height:1.3}
+.award .by{display:block;font:400 .74rem var(--mono);color:var(--sky);margin-bottom:.45rem}
+.award p{margin:0;color:var(--muted);font-size:.9rem}
+.award.top{border-color:rgba(167,139,250,.4);background:linear-gradient(180deg,rgba(167,139,250,.08),rgba(255,255,255,.012))}
+
+.tl-item .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem}
+
 @media(max-width:600px){.term pre{font-size:.74rem}.fact{flex-direction:column;gap:.2rem}.fact dd{text-align:left}.nav{padding-left:.8rem}.hero{padding-top:6.5rem}.status{font-size:.72rem}}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -259,6 +309,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   <nav class="links" aria-label="Secciones">
     <a href="#sobre-mi">Sobre mí</a>
     <a href="#proyectos">Proyectos</a>
+    <a href="#logros">Logros</a>
     <a href="#trayectoria">Trayectoria</a>
     <a href="#habilidades">Habilidades</a>
   </nav>
@@ -271,10 +322,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="status fade"><i></i>Disponible · remoto o híbrido (CDMX / Edomex)</span>
+        <span class="status fade"><i></i>Disponible · desarrollo, datos, ventas y negocios</span>
         <h1><span class="line"><span>Carlos Abraham</span></span><span class="line"><span class="grad">Torres Alvarez</span></span></h1>
-        <p class="roles fade d1"><b id="role">Desarrollador Full-Stack Jr</b><span class="caret" aria-hidden="true"></span></p>
-        <p class="lead fade d2">Construyo aplicaciones web de punta a punta con TypeScript: interfaz en React y Next.js, API en Node.js y base de datos relacional. Fundador de Nexo Digital MX.</p>
+        <p class="roles fade d1"><b id="role">Desarrollador de software</b><span class="caret" aria-hidden="true"></span></p>
+        <p class="lead fade d2">Ingeniería de software con visión de negocio. Desarrollo aplicaciones web y bases de datos, fundé mi propia empresa de tecnología y sé vender, atender clientes y operar en eventos corporativos de nivel internacional.</p>
         <div class="cta fade d3">
           <a class="btn primary magnetic" href="#proyectos">Ver proyectos
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
@@ -298,11 +349,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
     </div>
   </section>
 
+  <!-- CIFRAS -->
+  <div class="wrap">
+    <div class="stats reveal" aria-label="Resumen en cifras">
+      <div class="stat"><b class="grad" data-count="6" data-suffix="+">6+</b><span>proyectos de software e IoT desarrollados</span></div>
+      <div class="stat"><b class="grad" data-count="2">2</b><span>concursos de innovación: HACKATEC e InnovaTecNM</span></div>
+      <div class="stat"><b class="grad" data-count="1">1</b><span>empresa de tecnología fundada: Nexo Digital MX</span></div>
+      <div class="stat"><b class="grad" data-count="1">1</b><span>reconocimiento institucional de gobierno municipal</span></div>
+    </div>
+  </div>
+
   <!-- MARQUESINA -->
-  <div class="marquee" aria-label="Tecnologías">
+  <div class="marquee" aria-label="Tecnologías y habilidades" style="margin-top:4rem">
     <div class="track">
-      <span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Fastify</span><span>PostgreSQL</span><span>Prisma</span><span>Tailwind CSS</span><span>Docker</span><span>WebSockets</span><span>Supabase</span><span>Playwright</span><span>SQL Server</span><span>MySQL</span>
-      <span aria-hidden="true">TypeScript</span><span aria-hidden="true">React</span><span aria-hidden="true">Next.js</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">Fastify</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">Prisma</span><span aria-hidden="true">Tailwind CSS</span><span aria-hidden="true">Docker</span><span aria-hidden="true">WebSockets</span><span aria-hidden="true">Supabase</span><span aria-hidden="true">Playwright</span><span aria-hidden="true">SQL Server</span><span aria-hidden="true">MySQL</span>
+      <span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Java</span><span>SQL Server</span><span>PostgreSQL</span><span>MySQL</span><span>Prisma</span><span>Docker</span><span>Ventas consultivas</span><span>Atención al cliente</span><span>Eventos corporativos</span><span>IoT y Arduino</span>
+      <span aria-hidden="true">TypeScript</span><span aria-hidden="true">React</span><span aria-hidden="true">Next.js</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">Java</span><span aria-hidden="true">SQL Server</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">MySQL</span><span aria-hidden="true">Prisma</span><span aria-hidden="true">Docker</span><span aria-hidden="true">Ventas consultivas</span><span aria-hidden="true">Atención al cliente</span><span aria-hidden="true">Eventos corporativos</span><span aria-hidden="true">IoT y Arduino</span>
     </div>
   </div>
 
@@ -312,18 +373,54 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
       <div class="eyebrow reveal">Sobre mí</div>
       <div class="about">
         <div class="reveal">
-          <h2>Código que resuelve <span class="grad">problemas reales.</span></h2>
-          <p>Soy <strong>Técnico en Programación</strong> y estudio <strong>Ingeniería en Sistemas Computacionales</strong> en el TESCI, donde además soy Representante de Carrera.</p>
-          <p>Fundé <strong>Nexo Digital MX</strong>, donde diseño y programo software para negocios. Desarrollé en equipo <strong>SIMU · CDMX</strong>, una plataforma de monitoreo urbano en tiempo real para HACKATEC 2026, y antes implementé un <strong>sistema de cobro municipal</strong> para el Ayuntamiento de Cuautitlán Izcalli, por el que recibí un reconocimiento institucional.</p>
-          <p>Vengo también de ventas y atención al cliente: sé escuchar qué necesita el usuario antes de escribir una línea de código.</p>
+          <h2>Tecnología que <span class="grad">genera resultados.</span></h2>
+          <p>Soy <strong>Técnico en Programación</strong> y estudio <strong>Ingeniería en Sistemas Computacionales</strong> en el TESCI, donde además soy <strong>Representante de Carrera</strong>.</p>
+          <p>He desarrollado software que usan instituciones y negocios reales: un <strong>sistema de cobro municipal</strong> para el Ayuntamiento de Cuautitlán Izcalli, que me valió un <strong>reconocimiento institucional</strong>; <strong>SIMU · CDMX</strong>, una plataforma de monitoreo urbano en tiempo real para HACKATEC 2026; y dos proyectos IoT presentados en <strong>InnovaTecNM</strong>.</p>
+          <p>Fundé <strong>Nexo Digital MX</strong>, mi empresa de tecnología, donde diseño, programo y vendo soluciones para negocios. Mi experiencia en <strong>ventas</strong> y como <strong>staff general en eventos corporativos</strong>, incluido un evento internacional de Ingram con inversionistas de todo el mundo, me enseñó a trabajar bajo presión, tratar con clientes de alto nivel y entender qué necesita el negocio antes de escribir código.</p>
         </div>
         <dl class="facts reveal">
-          <div class="fact"><dt>Busco</dt><dd>Desarrollador Jr · Full-Stack, Frontend o Backend</dd></div>
-          <div class="fact"><dt>Stack</dt><dd>TypeScript · React · Next.js · Node.js · SQL</dd></div>
-          <div class="fact"><dt>Modalidad</dt><dd>Remoto o híbrido</dd></div>
+          <div class="fact"><dt>Busco</dt><dd>Desarrollo de software, bases de datos, ventas tech o negocios</dd></div>
+          <div class="fact"><dt>Lenguajes</dt><dd>TypeScript · JavaScript · Java · SQL · C/C++</dd></div>
+          <div class="fact"><dt>Fortalezas</dt><dd>Código + trato con clientes + trabajo bajo presión</dd></div>
+          <div class="fact"><dt>Modalidad</dt><dd>Presencial, remoto o híbrido</dd></div>
           <div class="fact"><dt>Ubicación</dt><dd>Cuautitlán Izcalli, Edo. Méx.</dd></div>
-          <div class="fact"><dt>Idiomas</dt><dd>Español nativo · Inglés B1</dd></div>
+          <div class="fact"><dt>Idiomas</dt><dd>Español nativo · Inglés B1 certificado</dd></div>
         </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUÉ APORTO -->
+  <section id="aporto">
+    <div class="wrap">
+      <div class="eyebrow reveal">Qué aporto</div>
+      <h2 class="reveal">Un perfil, <span class="grad">cuatro frentes.</span></h2>
+      <p class="sub reveal">Puedo sumar en el área donde tu equipo me necesite, de la terminal a la mesa de negociación.</p>
+      <div class="values">
+        <article class="card value reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-4 3 4 3m8-6 4 3-4 3M14 5l-4 14"/></svg></div>
+          <h3>Desarrollo de software</h3>
+          <p>Aplicaciones web completas: interfaz, API, base de datos y puesta en marcha.</p>
+          <ul><li>Frontend con React y Next.js</li><li>APIs REST y tiempo real con Node.js</li><li>Java, C/C++ para IoT</li><li>Pruebas E2E y Docker</li></ul>
+        </article>
+        <article class="card value reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+          <h3>Bases de datos</h3>
+          <p>Modelado relacional, consultas y sistemas administrativos con datos reales.</p>
+          <ul><li>SQL Server, MySQL y PostgreSQL</li><li>Modelado y normalización</li><li>Prisma y Supabase</li><li>Seguridad por filas (RLS)</li></ul>
+        </article>
+        <article class="card value reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
+          <h3>Ventas y negocios</h3>
+          <p>Prospección, ventas consultivas y cierre, ahora aplicadas a mi propia empresa.</p>
+          <ul><li>Ventas B2B y B2C</li><li>Prospección y seguimiento</li><li>Propuestas y cotizaciones</li><li>Marketing digital automatizado</li></ul>
+        </article>
+        <article class="card value reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M15.5 14.3A5 5 0 0 1 21 19"/></svg></div>
+          <h3>Operación y clientes</h3>
+          <p>Eventos corporativos, atención al público y liderazgo estudiantil.</p>
+          <ul><li>Staff general en eventos internacionales</li><li>Atención a clientes e invitados</li><li>Punto de venta y caja</li><li>Representante de Carrera</li></ul>
+        </article>
       </div>
     </div>
   </section>
@@ -333,7 +430,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
     <div class="wrap">
       <div class="eyebrow reveal">Proyectos</div>
       <h2 class="reveal">Lo que he <span class="grad">construido.</span></h2>
-      <p class="sub reveal">Desde plataformas en tiempo real hasta sistemas administrativos que usa gente de verdad.</p>
+      <p class="sub reveal">Abre cada proyecto para ver el reto, lo que hice y el resultado.</p>
 
       <div class="bento">
         <article class="card span4 reveal">
@@ -354,26 +451,42 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
           </div>
           <div class="body">
             <span class="where">HACKATEC 2026 · Proyecto en equipo</span>
-            <h3>SIMU · CDMX</h3>
-            <p>Plataforma de monitoreo urbano en tiempo real: mapa 3D con 12 capas, motor de reglas, autenticación por roles y actualizaciones en vivo. Monorepo con frontend, API, simulador de sensores y servicio de IA, con pruebas E2E.</p>
+            <h3>SIMU · CDMX: Sistema Inteligente de Monitoreo Urbano</h3>
+            <p>Plataforma para que una ciudad detecte y administre incidencias de movilidad, seguridad, infraestructura y accesibilidad. Integra cámaras con visión artificial, coladeras inteligentes con Arduino y sensor ultrasónico, información geoespacial y un motor de reglas.</p>
             <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Fastify</span><span class="tag">Prisma</span><span class="tag">WebSockets</span><span class="tag">MapLibre</span><span class="tag">Docker</span><span class="tag">Playwright</span></div>
+            <details class="case">
+              <summary>Ver caso completo</summary>
+              <div class="grid3">
+                <div><h4>Reto</h4><ul><li>Unificar en un solo centro de control información de cámaras, sensores y reportes que hoy vive dispersa.</li><li>Entregar una demo funcional y completa en el tiempo de un hackatón.</li></ul></div>
+                <div><h4>Lo que hicimos</h4><ul><li>Monorepo con frontend en React, API en Fastify con Prisma, autenticación por roles con JWT y actualizaciones en vivo por WebSockets.</li><li>Mapa 3D con 12 capas, motor de reglas, intersección con semáforo adaptativo y vista de predicción.</li><li>Vistas de dashboard, incidencias, mantenimiento, accesibilidad, dispositivos, reglas, usuarios y bitácoras, con estados de error y sin conexión.</li></ul></div>
+                <div><h4>Resultado</h4><ul><li>Proyecto entregado completo: las 11 fases y todas las vistas de la especificación.</li><li>6 escenarios de demostración cubiertos con pruebas E2E automatizadas.</li></ul></div>
+              </div>
+            </details>
             <a class="link" href="https://github.com/abraham-src/HACKATEC-2026" target="_blank" rel="noopener">Ver código ↗</a>
           </div>
         </article>
 
         <article class="card span2 reveal">
-
           <div class="viz dash" aria-hidden="true">
             <div class="kpi"><small>por cobrar</small><b>$48k</b></div>
             <div class="kpi"><small>cobrado</small><b class="grad">$31k</b></div>
             <div class="kpi"><small>leads</small><b>27</b></div>
-            <span class="gauge" style="top:auto;bottom:.6rem;right:.8rem">vista demo</span><div class="bars"><i style="--h:38%"></i><i style="--h:62%"></i><i style="--h:45%"></i><i style="--h:80%"></i><i style="--h:56%"></i><i style="--h:92%"></i><i style="--h:70%"></i></div>
+            <span class="gauge" style="top:auto;bottom:.6rem;right:.8rem">vista demo</span>
+            <div class="bars"><i style="--h:38%"></i><i style="--h:62%"></i><i style="--h:45%"></i><i style="--h:80%"></i><i style="--h:56%"></i><i style="--h:92%"></i><i style="--h:70%"></i></div>
           </div>
           <div class="body">
-            <span class="where">Nexo Digital MX · 2026</span>
+            <span class="where">Nexo Digital MX · Fundador · 2026</span>
             <h3>Nexo Digital MX y CobraBot</h3>
-            <p>Plataforma de mi empresa de software, CRM de prospectos y sistema de cobranza por WhatsApp con API REST, importación CSV y publicación automática en Facebook vía Graph API.</p>
+            <p>Mi empresa de tecnología: plataforma web, CRM de ventas y CobraBot, un sistema de cobranza por WhatsApp para pequeños negocios.</p>
             <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">Meta API</span></div>
+            <details class="case">
+              <summary>Ver caso completo</summary>
+              <div class="grid3">
+                <div><h4>Reto</h4><ul><li>Los negocios locales pierden dinero por clientes que no pagan a tiempo y no tienen presencia digital.</li></ul></div>
+                <div><h4>Lo que hice</h4><ul><li>Sitio con catálogo de 9 soluciones generado desde una sola fuente de datos.</li><li>CobraBot: API REST, importación CSV, panel de indicadores y plantillas de recordatorio.</li><li>CRM con generador de prospectos y seguimiento por producto.</li><li>Base de datos PostgreSQL con seguridad por filas y endpoints protegidos.</li><li>Publicación automática en Facebook con la Graph API e imágenes generadas por código.</li></ul></div>
+                <div><h4>Resultado</h4><ul><li>Empresa lanzada con página, marca y un mes de contenido programado de forma automática.</li></ul></div>
+              </div>
+            </details>
           </div>
         </article>
 
@@ -388,8 +501,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
           <div class="body">
             <span class="where">Ayuntamiento de Cuautitlán Izcalli / CECyTEM</span>
             <h3>Sistema de Cobro Municipal</h3>
-            <p>Plataforma administrativa para el registro y cobro de agua, predial y multas, con base de datos relacional. Recibí un reconocimiento institucional por mi desempeño en el proyecto.</p>
-            <div class="tags"><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Modelado de datos</span></div>
+            <p>Plataforma administrativa para el registro y cobro de agua, predial y multas municipales, desarrollada e implementada para el Ayuntamiento.</p>
+            <div class="tags"><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Modelado de datos</span><span class="tag">Sistema administrativo</span></div>
+            <details class="case">
+              <summary>Ver caso completo</summary>
+              <div class="grid3">
+                <div><h4>Reto</h4><ul><li>Llevar el registro y cobro de tres conceptos municipales a una plataforma con base de datos.</li></ul></div>
+                <div><h4>Lo que hice</h4><ul><li>Desarrollo e implementación de la plataforma administrativa.</li><li>Diseño de la base de datos relacional para registros y cobros.</li></ul></div>
+                <div><h4>Resultado</h4><ul><li>Reconocimiento institucional del Ayuntamiento de Cuautitlán Izcalli por mi desempeño en el proyecto.</li></ul></div>
+              </div>
+            </details>
           </div>
         </article>
 
@@ -406,10 +527,37 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
           <div class="body">
             <span class="where">InnovaTecNM</span>
             <h3>IoT: cadena de frío y calidad del agua</h3>
-            <p>Monitoreo en tiempo real de transporte farmacéutico con sensores de temperatura, GPS, apertura de puertas y alertas automáticas, y un sistema de captura y análisis de datos de calidad del agua.</p>
-            <div class="tags"><span class="tag">IoT</span><span class="tag">Arduino</span><span class="tag">Sensores</span><span class="tag">GPS</span><span class="tag">Análisis de datos</span></div>
+            <p>Dos proyectos de hardware y software presentados en InnovaTecNM, la cumbre de innovación del Tecnológico Nacional de México.</p>
+            <div class="tags"><span class="tag">IoT</span><span class="tag">Arduino</span><span class="tag">C/C++</span><span class="tag">Sensores</span><span class="tag">GPS</span><span class="tag">Análisis de datos</span></div>
+            <details class="case">
+              <summary>Ver caso completo</summary>
+              <div class="grid3">
+                <div><h4>Cadena de frío</h4><ul><li>Monitoreo en tiempo real de unidades de transporte farmacéutico.</li><li>Sensores de temperatura, geolocalización GPS y estado de apertura de puertas.</li><li>Alertas automáticas cuando algo sale de rango.</li></ul></div>
+                <div><h4>Filtro de agua inteligente</h4><ul><li>Sistema de monitoreo y captura de datos de sensores de calidad del agua.</li><li>Análisis de los datos en tiempo real.</li></ul></div>
+              </div>
+            </details>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGROS -->
+  <section id="logros">
+    <div class="wrap">
+      <div class="eyebrow reveal">Logros y reconocimientos</div>
+      <h2 class="reveal">Resultados que <span class="grad">hablan por mí.</span></h2>
+      <p class="sub reveal">Reconocimientos, competencias, liderazgo y certificaciones.</p>
+      <div class="awards">
+        <article class="card award top reveal"><span class="medal" aria-hidden="true">🏛️</span><div><h3>Reconocimiento institucional</h3><span class="by">Ayuntamiento de Cuautitlán Izcalli</span><p>Por mi desempeño en el desarrollo e implementación del Sistema de Cobro Municipal.</p></div></article>
+        <article class="card award top reveal"><span class="medal" aria-hidden="true">⚡</span><div><h3>HACKATEC 2026</h3><span class="by">Hackatón · proyecto en equipo</span><p>SIMU · CDMX entregado completo: 11 fases, todas las vistas y 6 escenarios con pruebas E2E.</p></div></article>
+        <article class="card award top reveal"><span class="medal" aria-hidden="true">💡</span><div><h3>InnovaTecNM</h3><span class="by">Tecnológico Nacional de México</span><p>Dos proyectos IoT presentados en la cumbre nacional de innovación: cadena de frío y filtro de agua inteligente.</p></div></article>
+        <article class="card award reveal"><span class="medal" aria-hidden="true">🚀</span><div><h3>Fundador de Nexo Digital MX</h3><span class="by">Emprendimiento · 2026</span><p>Lancé mi empresa de tecnología con 9 soluciones para negocios y marketing automatizado.</p></div></article>
+        <article class="card award reveal"><span class="medal" aria-hidden="true">🌎</span><div><h3>Evento internacional de Ingram</h3><span class="by">Staff general · Weil &amp; Co</span><p>Parte del equipo de un evento con inversionistas de distintos países, además de Chedraui Media.</p></div></article>
+        <article class="card award reveal"><span class="medal" aria-hidden="true">🎓</span><div><h3>Representante de Carrera</h3><span class="by">TESCI</span><p>Vocero de los estudiantes de Ingeniería en Sistemas Computacionales ante la institución.</p></div></article>
+        <article class="card award reveal"><span class="medal" aria-hidden="true">📜</span><div><h3>HTML5 Application Development</h3><span class="by">Certiport</span><p>Certificación oficial en desarrollo de aplicaciones con HTML5, CSS y JavaScript.</p></div></article>
+        <article class="card award reveal"><span class="medal" aria-hidden="true">🇬🇧</span><div><h3>EnglishScore B1 Intermediate</h3><span class="by">British Council</span><p>Inglés certificado para leer documentación técnica y comunicarme en entornos internacionales.</p></div></article>
+        <article class="card award reveal"><span class="medal" aria-hidden="true">💻</span><div><h3>Técnico en Programación</h3><span class="by">CECyTEM</span><p>Formación técnica en desarrollo de software y bases de datos.</p></div></article>
       </div>
     </div>
   </section>
@@ -419,33 +567,44 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
     <div class="wrap">
       <div class="eyebrow reveal">Trayectoria</div>
       <h2 class="reveal">Mi <span class="grad">camino.</span></h2>
-      <p class="sub reveal">Formación técnica, proyectos con impacto y experiencia directa con clientes.</p>
+      <p class="sub reveal">Tecnología, emprendimiento, ventas y operación de eventos.</p>
       <div class="timeline" id="timeline">
         <span class="tl-fill" aria-hidden="true"></span>
         <div class="tl-item reveal">
           <div class="when">2026 — actual</div>
           <h3>Fundador y desarrollador full-stack <span>· Nexo Digital MX</span></h3>
-          <p>Diseño y desarrollo de la plataforma de la empresa, CobraBot (cobranza por WhatsApp), CRM de prospectos y automatización de redes con la Graph API de Meta.</p>
+          <p>Dirijo mi empresa de tecnología de punta a punta: desarrollo de la plataforma y de CobraBot, ventas a negocios, marca y marketing automatizado en redes sociales.</p>
+          <div class="chips"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Ventas B2B</span><span class="tag">Marketing digital</span></div>
         </div>
         <div class="tl-item reveal">
           <div class="when">2026</div>
-          <h3>SIMU · CDMX <span>· HACKATEC 2026</span></h3>
-          <p>Plataforma de monitoreo urbano desarrollada en equipo: React, Fastify, Prisma, WebSockets, Docker y pruebas E2E con Playwright.</p>
+          <h3>Desarrollador en equipo <span>· HACKATEC 2026</span></h3>
+          <p>SIMU · CDMX, plataforma de monitoreo urbano en tiempo real entregada completa, con pruebas automatizadas.</p>
+          <div class="chips"><span class="tag">React</span><span class="tag">Fastify</span><span class="tag">WebSockets</span><span class="tag">Docker</span></div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="when">Eventos corporativos</div>
+          <h3>Staff general <span>· Weil &amp; Co</span></h3>
+          <p>Staff general en eventos corporativos de alto perfil, entre ellos <strong>Chedraui Media</strong> y un <strong>evento internacional de Ingram</strong> con inversionistas de todo el mundo. Apoyo en la operación del evento, atención a asistentes e invitados y coordinación con el equipo bajo tiempos ajustados.</p>
+          <div class="chips"><span class="tag">Eventos internacionales</span><span class="tag">Atención a invitados</span><span class="tag">Trabajo bajo presión</span></div>
         </div>
         <div class="tl-item reveal">
           <div class="when">En curso</div>
           <h3>Ingeniería en Sistemas Computacionales <span>· TESCI</span></h3>
-          <p>Representante de Carrera. Proyectos IoT en InnovaTecNM: cadena de frío y filtro de agua inteligente.</p>
+          <p>Representante de Carrera. Proyectos IoT presentados en InnovaTecNM: cadena de frío y filtro de agua inteligente.</p>
+          <div class="chips"><span class="tag">Liderazgo</span><span class="tag">IoT</span><span class="tag">Innovación</span></div>
         </div>
         <div class="tl-item reveal">
           <div class="when">Formación técnica</div>
           <h3>Técnico en Programación <span>· CECyTEM</span></h3>
           <p>Desarrollo e implementación del Sistema de Cobro Municipal para el Ayuntamiento de Cuautitlán Izcalli, con reconocimiento institucional.</p>
+          <div class="chips"><span class="tag">SQL</span><span class="tag">Sistemas administrativos</span></div>
         </div>
         <div class="tl-item reveal">
           <div class="when">Experiencia comercial</div>
-          <h3>Ventas y atención al cliente <span>· sector automotriz y cafetería</span></h3>
-          <p>Ventas consultivas, seguimiento de clientes, operación de punto de venta y resolución de incidencias bajo presión.</p>
+          <h3>Asesor de ventas y atención al cliente <span>· sector automotriz y cafetería</span></h3>
+          <p>Prospección y seguimiento de clientes, ventas consultivas, operación de punto de venta, arqueos de caja y resolución de incidencias bajo presión.</p>
+          <div class="chips"><span class="tag">Ventas consultivas</span><span class="tag">Prospección</span><span class="tag">Punto de venta</span></div>
         </div>
       </div>
     </div>
@@ -455,21 +614,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   <section id="habilidades">
     <div class="wrap">
       <div class="eyebrow reveal">Habilidades</div>
-      <h2 class="reveal">Mi <span class="grad">stack.</span></h2>
-      <p class="sub reveal">Herramientas que he usado en proyectos reales.</p>
+      <h2 class="reveal">Mi <span class="grad">caja de herramientas.</span></h2>
+      <p class="sub reveal">Técnicas y de negocio, usadas en proyectos y trabajos reales.</p>
       <div class="skills">
-        <div class="card skill reveal"><h3><i>◧</i>Frontend</h3>
-          <ul class="pills"><li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>HTML y CSS</li><li>TanStack Query</li><li>Zustand</li></ul></div>
-        <div class="card skill reveal"><h3><i>⚙</i>Backend y datos</h3>
-          <ul class="pills"><li>Node.js</li><li>Fastify</li><li>APIs REST</li><li>WebSockets</li><li>Prisma</li><li>PostgreSQL</li><li>SQL Server</li><li>MySQL</li><li>Java</li></ul></div>
+        <div class="card skill reveal"><h3><i>◧</i>Lenguajes y frontend</h3>
+          <ul class="pills"><li>TypeScript</li><li>JavaScript</li><li>Java</li><li>C/C++ (Arduino)</li><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>HTML y CSS</li><li>TanStack Query</li><li>Zustand</li></ul></div>
+        <div class="card skill reveal"><h3><i>⚙</i>Backend y bases de datos</h3>
+          <ul class="pills"><li>Node.js</li><li>Fastify</li><li>APIs REST</li><li>WebSockets</li><li>SQL</li><li>SQL Server</li><li>MySQL</li><li>PostgreSQL</li><li>Prisma</li><li>Supabase</li></ul></div>
         <div class="card skill reveal"><h3><i>⌘</i>Herramientas</h3>
-          <ul class="pills"><li>Git y GitHub</li><li>Docker</li><li>Playwright</li><li>Supabase</li><li>ESLint</li><li>IoT y Arduino</li><li>Soporte TI</li></ul></div>
-        <div class="card skill reveal"><h3><i>✦</i>Certificaciones</h3>
-          <ul class="certs">
-            <li>HTML5 Application Development<small>Certiport</small></li>
-            <li>EnglishScore B1 Intermediate<small>British Council</small></li>
-            <li>Reconocimiento institucional<small>Ayuntamiento de Cuautitlán Izcalli</small></li>
-          </ul></div>
+          <ul class="pills"><li>Git y GitHub</li><li>Docker</li><li>Playwright</li><li>ESLint</li><li>Meta Graph API</li><li>IoT y sensores</li><li>Soporte técnico TI</li><li>Microsoft Office</li></ul></div>
+        <div class="card skill reveal"><h3><i>✦</i>Negocio y personas</h3>
+          <ul class="pills"><li>Ventas B2B y B2C</li><li>Prospección</li><li>Negociación y cierre</li><li>Atención al cliente</li><li>Eventos corporativos</li><li>Punto de venta y caja</li><li>Liderazgo</li><li>Trabajo en equipo</li></ul></div>
       </div>
     </div>
   </section>
@@ -480,7 +635,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
       <div class="contact reveal">
         <div class="eyebrow" style="justify-content:center">Contacto</div>
         <h2>¿Construimos algo <span class="grad">juntos?</span></h2>
-        <p>Busco mi siguiente reto como desarrollador junior. Si tu equipo necesita a alguien con proyectos reales y ganas de aprender, escríbeme.</p>
+        <p>Busco mi siguiente reto en desarrollo de software, bases de datos, ventas o negocios. Si tu equipo necesita a alguien que programe, venda y resuelva, escríbeme.</p>
         <div class="cta">
           <a class="btn primary magnetic" target="_blank" rel="noopener" href="https://wa.me/525561156521?text=Hola%20Carlos%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20platicar%20contigo.">Escribir por WhatsApp</a>
           <a class="btn magnetic" href="https://www.linkedin.com/in/carlos-abraham-torres-alvarez-292b0b311" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -513,12 +668,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   var code = [
     ['c', '// perfil.ts\n'],
     ['k', 'const '], ['p', 'carlos'], ['', ' = {\n'],
-    ['', '  rol: '], ['s', '"Desarrollador Full-Stack Jr"'], ['', ',\n'],
-    ['', '  stack: ['], ['s', '"TypeScript"'], ['', ', '], ['s', '"React"'], ['', ', '], ['s', '"Next.js"'], ['', ',\n'],
-    ['', '          '], ['s', '"Node.js"'], ['', ', '], ['s', '"SQL"'], ['', '],\n'],
-    ['', '  proyectos: '], ['n', '4'], ['', ',\n'],
+    ['', '  areas: ['], ['s', '"software"'], ['', ', '], ['s', '"datos"'], ['', ',\n           '], ['s', '"ventas"'], ['', ', '], ['s', '"negocios"'], ['', '],\n'],
+    ['', '  lenguajes: ['], ['s', '"TS"'], ['', ', '], ['s', '"Java"'], ['', ', '], ['s', '"SQL"'], ['', ', '], ['s', '"C++"'], ['', '],\n'],
+    ['', '  proyectos: '], ['n', '6'], ['', ',\n'],
+    ['', '  reconocimientos: '], ['n', '1'], ['', ',\n'],
     ['', '  fundador: '], ['s', '"Nexo Digital MX"'], ['', ',\n'],
-    ['', '  ubicacion: '], ['s', '"Izcalli, MX"'], ['', ',\n'],
+    ['', '  eventos: '], ['s', '"internacionales"'], ['', ',\n'],
     ['', '  disponible: '], ['k', 'true'], ['', ',\n'],
     ['', '};\n\n'],
     ['p', 'carlos'], ['', '.'], ['p', 'contratar'], ['', '(); '], ['c', '// 🚀']
@@ -540,7 +695,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   }
 
   /* Roles que se escriben y borran */
-  var roles = ['Desarrollador Full-Stack Jr', 'Frontend con React y Next.js', 'Backend con Node.js y SQL', 'Fundador de Nexo Digital MX'];
+  var roles = ['Desarrollador de software', 'Full-Stack: React, Node.js y SQL', 'Bases de datos y sistemas', 'Ventas y negocios', 'Fundador de Nexo Digital MX'];
   var roleEl = document.getElementById('role');
   if (!reduce) {
     var ri = 0, txt = roles[0], del = false;
@@ -611,6 +766,26 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
       });
       b.addEventListener('pointerleave', function () { b.style.transform = ''; });
     });
+  }
+
+  /* Cifras que cuentan hacia arriba */
+  var nums = document.querySelectorAll('[data-count]');
+  if ('IntersectionObserver' in window && !reduce) {
+    var co = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target, to = +el.getAttribute('data-count'), suf = el.getAttribute('data-suffix') || '', t0 = null;
+        el.textContent = '0' + suf;
+        requestAnimationFrame(function step(t) {
+          if (!t0) t0 = t;
+          var k = Math.min(1, (t - t0) / 1400), v = Math.round(to * (1 - Math.pow(1 - k, 3)));
+          el.textContent = v + suf;
+          if (k < 1) requestAnimationFrame(step);
+        });
+        co.unobserve(el);
+      });
+    }, { threshold: 0.6 });
+    nums.forEach(function (n) { co.observe(n); });
   }
 
   /* Enlace activo en la navegación */
