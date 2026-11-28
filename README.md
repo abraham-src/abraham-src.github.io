@@ -1,6 +1,6 @@
 # Portafolio de Carlos Abraham Torres Alvarez
 
-Mi portafolio web personal. Reúne mis proyectos de IoT y bases de datos, mi experiencia en ventas y atención al cliente, mis habilidades y mis formas de contacto.
+Mi portafolio web personal como desarrollador Full-Stack Jr: proyectos, trayectoria, stack y contacto.
 
 **Sitio en vivo:** https://abraham-src.github.io
 
@@ -10,15 +10,17 @@ Desarrollador Full-Stack Jr (TypeScript, React, Next.js, Node.js, SQL). Técnico
 
 ## Qué incluye el sitio
 
-- Presentación y datos de contacto, con botón directo a WhatsApp y descarga del CV.
-- Proyectos y experiencia con filtro por categoría: Tecnología & IoT y Comercial & Ventas.
-- Habilidades divididas por área, más certificaciones e idiomas.
-- Botón para copiar el correo al portapapeles.
-- Diseño en modo oscuro, adaptado a computadora y celular.
+- Portada con texto animado, terminal que escribe un resumen de perfil y botones magnéticos.
+- Proyectos en cuadrícula tipo bento, cada uno con una vista ilustrativa animada (mapa, panel, tabla y gráfica).
+- Línea de tiempo de trayectoria que se dibuja al hacer scroll.
+- Habilidades por área, certificaciones y contacto con copia de correo.
+- Fondo con degradados en movimiento, luz que sigue al cursor y barra de progreso de lectura.
+- Vista previa para LinkedIn y WhatsApp (`og-image.png`).
+- Accesible: respeta "reducir movimiento" del sistema y se adapta a celular.
 
 ## Tecnologías
 
-HTML5, CSS3 y JavaScript sin librerías ni compilación. Todo está en un solo archivo, `index.html`. Las fuentes (Inter y JetBrains Mono) se cargan desde Google Fonts.
+HTML5, CSS3 y JavaScript sin librerías ni compilación. Todo está en un solo archivo, `index.html`. Las fuentes (Geist y Geist Mono) se cargan desde Google Fonts.
 
 ## Estructura
 
@@ -26,6 +28,7 @@ HTML5, CSS3 y JavaScript sin librerías ni compilación. Todo está en un solo a
 .
 ├── index.html            # Sitio completo (HTML, CSS y JS)
 ├── CV_Carlos_Torres.pdf  # CV que se descarga desde el botón
+├── og-image.png          # Imagen de vista previa al compartir el link
 └── README.md
 ```
 

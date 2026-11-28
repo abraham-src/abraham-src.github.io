@@ -3,186 +3,266 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carlos Abraham Torres Alvarez | Desarrollador Full-Stack Jr · TypeScript, React, Node.js</title>
-<meta name="description" content="Desarrollador Full-Stack Jr. TypeScript, React, Next.js, Node.js (Fastify), SQL y Docker. Fundador de Nexo Digital MX. Técnico en Programación y estudiante de Ing. en Sistemas Computacionales. Disponible para trabajo remoto o híbrido.">
-<meta name="theme-color" content="#09090b">
+<title>Carlos Torres · Desarrollador Full-Stack Jr</title>
+<meta name="description" content="Desarrollador Full-Stack Jr. TypeScript, React, Next.js, Node.js y SQL. Fundador de Nexo Digital MX. Disponible para trabajo remoto o híbrido en CDMX y Edomex.">
+<meta name="theme-color" content="#06070b">
+<link rel="canonical" href="https://abraham-src.github.io/">
+<!-- Vista previa al compartir en LinkedIn, WhatsApp y otras redes -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abraham-src.github.io/">
+<meta property="og:title" content="Carlos Torres · Desarrollador Full-Stack Jr">
+<meta property="og:description" content="TypeScript · React · Next.js · Node.js · SQL. Proyectos reales, desde plataformas de monitoreo urbano hasta sistemas de cobranza.">
+<meta property="og:image" content="https://abraham-src.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abraham-src.github.io/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%23a78bfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='30' text-anchor='middle' fill='%2306070b'%3ECT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#09090b;
-  --surface:rgba(255,255,255,.03);
-  --surface-hover:rgba(255,255,255,.055);
-  --border:rgba(255,255,255,.08);
-  --border-strong:rgba(255,255,255,.16);
-  --text:#e4e4e7;
-  --muted:#a1a1aa;
-  --accent:#38bdf8;
-  --accent-soft:rgba(56,189,248,.12);
-  --radius:14px;
-  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --bg:#06070b; --bg2:#0b0d14;
+  --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
+  --text:#ededf2; --muted:#9a9cab; --dim:#62657a;
+  --sky:#38bdf8; --violet:#a78bfa; --pink:#f0abfc; --green:#4ade80;
+  --grad:linear-gradient(100deg,var(--sky),var(--violet) 55%,var(--pink));
+  --sans:'Geist',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:'Geist Mono',ui-monospace,Menlo,Consolas,monospace;
+  --r:18px; --ease:cubic-bezier(.2,.8,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{
-  margin:0;background:var(--bg);color:var(--text);
-  font-family:var(--sans);font-size:16px;line-height:1.65;
-  -webkit-font-smoothing:antialiased;
-  background-image:radial-gradient(ellipse 70% 40% at 50% -10%,rgba(56,189,248,.14),transparent 70%);
-  background-repeat:no-repeat;
-}
+html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--bg)}
+body{margin:0;color:var(--text);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-section{padding:5.5rem 0 1rem}
-h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.02em}
-h2{font-size:clamp(1.6rem,3.2vw,2.1rem);font-weight:700;margin-bottom:.6rem}
-.lead{color:var(--muted);max-width:62ch;margin:0 0 2.2rem}
+img,svg{display:block}
+::selection{background:rgba(167,139,250,.35)}
+:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
 .mono{font-family:var(--mono)}
+.hero .wrap>*,.about>*,.bento>*,.skills>*,.facts>*{min-width:0}
+.term pre{overflow-x:auto}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
-/* Navbar */
-.nav{
-  position:sticky;top:0;z-index:50;
-  background:rgba(9,9,11,.72);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--border);
-}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:1rem}
-.brand{font-family:var(--mono);font-size:.9rem;font-weight:500;display:flex;align-items:center;gap:.55rem}
-.brand i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
-.links{display:none;gap:1.6rem;font-size:.9rem;color:var(--muted)}
-.links a{transition:color .2s}
-.links a:hover,.links a.active{color:var(--text)}
-@media(min-width:760px){.links{display:flex}}
+/* ---------- Fondo vivo ---------- */
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bg::before{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:72px 72px;opacity:.45;
+  mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%)}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;will-change:transform}
+.b1{width:560px;height:560px;left:-140px;top:-160px;background:#1d4ed8;animation:float1 22s ease-in-out infinite}
+.b2{width:520px;height:520px;right:-160px;top:80px;background:#7c3aed;animation:float2 26s ease-in-out infinite}
+.b3{width:420px;height:420px;left:35%;top:520px;background:#0e7490;opacity:.35;animation:float3 30s ease-in-out infinite}
+@keyframes float1{50%{transform:translate(120px,90px) scale(1.1)}}
+@keyframes float2{50%{transform:translate(-110px,120px) scale(.92)}}
+@keyframes float3{50%{transform:translate(90px,-80px) scale(1.15)}}
+.spot{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(600px circle at var(--mx,50%) var(--my,30%),rgba(56,189,248,.07),transparent 45%)}
+.noise{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
-/* Buttons */
-.btn{
-  display:inline-flex;align-items:center;gap:.5rem;
-  padding:.65rem 1.1rem;border-radius:10px;
-  font:500 .92rem var(--sans);color:var(--text);
-  border:1px solid var(--border-strong);background:var(--surface);
-  cursor:pointer;transition:background .2s,border-color .2s,transform .2s;
-}
-.btn:hover{background:var(--surface-hover);border-color:rgba(255,255,255,.28)}
-.btn:active{transform:translateY(1px)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#03111a;font-weight:600}
-.btn.primary:hover{background:#7dd3fc;border-color:#7dd3fc}
+/* ---------- Barra de progreso y navegación ---------- */
+.progress{position:fixed;top:0;left:0;height:2px;width:100%;z-index:60;background:var(--grad);transform-origin:0 50%;transform:scaleX(0)}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1160px,100% - 1.5rem);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem .6rem .55rem 1.1rem;
+  border:1px solid var(--line);border-radius:999px;background:rgba(10,11,17,.55);
+  backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);
+  transition:background .3s,border-color .3s}
+.nav.scrolled{background:rgba(10,11,17,.82);border-color:var(--line2)}
+.brand{display:flex;align-items:center;gap:.6rem;font:500 .9rem var(--mono)}
+.logo{width:30px;height:30px;border-radius:9px;background:var(--grad);display:grid;place-items:center;color:#06070b;font:800 .8rem var(--sans)}
+.links{display:none;gap:.3rem}
+.links a{font-size:.88rem;color:var(--muted);padding:.4rem .8rem;border-radius:999px;transition:color .2s,background .2s}
+.links a:hover,.links a.active{color:var(--text);background:rgba(255,255,255,.06)}
+@media(min-width:880px){.links{display:flex}}
+
+/* ---------- Botones ---------- */
+.btn{position:relative;display:inline-flex;align-items:center;gap:.55rem;padding:.8rem 1.25rem;border-radius:999px;
+  font:600 .93rem var(--sans);color:var(--text);border:1px solid var(--line2);background:rgba(255,255,255,.03);
+  cursor:pointer;transition:transform .25s var(--ease),background .25s,border-color .25s;will-change:transform}
+.btn:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.28)}
 .btn svg{width:17px;height:17px;flex:none}
-.btn.small{padding:.45rem .8rem;font-size:.85rem}
+.btn.primary{border:0;color:#06070b;background:linear-gradient(100deg,#38bdf8,#a78bfa,#f0abfc,#a78bfa,#38bdf8);background-size:200% 100%;animation:shine 6s linear infinite}
+.btn.primary:hover{box-shadow:0 10px 40px -10px rgba(167,139,250,.7)}
+@keyframes shine{to{background-position:200% 0}}
+.btn.sm{padding:.5rem .95rem;font-size:.85rem}
 
-/* Hero */
-.hero{padding:5rem 0 2rem}
-.status{
-  display:inline-flex;align-items:center;gap:.6rem;
-  font:400 .8rem var(--mono);color:var(--muted);
-  padding:.4rem .85rem;border:1px solid var(--border);border-radius:999px;background:var(--surface);
-}
-.status i{width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2.4s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
-.hero h1{font-size:clamp(2.4rem,7vw,4.4rem);font-weight:700;margin:1.4rem 0 1rem;max-width:14ch}
-.hero .role{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--text);max-width:52ch;margin:0 0 .6rem}
-.hero .role span{color:var(--muted)}
-.hero .loc{color:var(--muted);font-size:.95rem;margin:0 0 2rem}
-.cta{display:flex;flex-wrap:wrap;gap:.7rem}
-.social{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;font-size:.9rem;color:var(--muted)}
-.social a{border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
-.social a:hover{color:var(--accent);border-color:var(--accent)}
+/* ---------- Hero ---------- */
+.hero{min-height:100svh;display:flex;align-items:center;padding:8rem 0 4rem}
+.hero .wrap{display:grid;gap:3.5rem;align-items:center}
+@media(min-width:980px){.hero .wrap{grid-template-columns:1.15fr .85fr}}
+.status{display:inline-flex;align-items:center;gap:.6rem;padding:.4rem .9rem .4rem .7rem;border:1px solid var(--line2);border-radius:999px;
+  font:400 .8rem var(--mono);color:var(--muted);background:rgba(255,255,255,.02)}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero h1{margin:1.4rem 0 1.1rem;font-size:clamp(2.7rem,6.4vw,4.7rem);line-height:.98;letter-spacing:-.045em;font-weight:800}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line span{display:inline-block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.loaded .hero h1 .line span{transform:none}
+.loaded .hero h1 .line:nth-child(2) span{transition-delay:.12s}
+.roles{font-size:clamp(1.1rem,2.2vw,1.4rem);color:var(--muted);margin:0 0 .7rem;min-height:1.6em}
+.roles b{color:var(--text);font-weight:600}
+.caret{display:inline-block;width:2px;height:1.1em;margin-left:3px;vertical-align:-3px;background:var(--sky);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.lead{max-width:54ch;color:var(--muted);margin:0 0 2rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-top:2rem;font:400 .82rem var(--mono);color:var(--dim)}
+.meta a:hover{color:var(--sky)}
+.fade{opacity:0;transform:translateY(16px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.loaded .fade{opacity:1;transform:none}
+.loaded .d1{transition-delay:.25s}.loaded .d2{transition-delay:.4s}.loaded .d3{transition-delay:.55s}.loaded .d4{transition-delay:.7s}.loaded .d5{transition-delay:.85s}
 
-/* Card base (glass) */
-.card{
-  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.04);
-}
+/* Terminal del hero */
+.term{position:relative;border-radius:var(--r);border:1px solid var(--line2);background:rgba(12,13,20,.78);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 40px 120px -30px rgba(124,58,237,.45);
+  transform-style:preserve-3d;transition:transform .4s var(--ease)}
+.term::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(140deg,rgba(56,189,248,.55),transparent 40%,transparent 60%,rgba(167,139,250,.55));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.term-bar{display:flex;align-items:center;gap:7px;padding:.85rem 1rem;border-bottom:1px solid var(--line)}
+.term-bar i{width:11px;height:11px;border-radius:50%}
+.term-bar span{margin-left:.6rem;font:400 .78rem var(--mono);color:var(--dim)}
+.term pre{margin:0;padding:1.2rem 1.3rem 1.4rem;font:400 .86rem/1.75 var(--mono);color:#c9cbe0;white-space:pre-wrap;min-height:330px}
+.k{color:#c4b5fd}.s{color:#86efac}.p{color:#7dd3fc}.c{color:#5f6278}.n{color:#fda4af}
 
-/* About */
-.about{display:grid;gap:2rem;grid-template-columns:1fr}
-.about p{margin:0 0 1rem;max-width:64ch}
-.facts{padding:1.4rem;display:grid;gap:1.1rem;align-content:start}
-.facts div{display:grid;gap:.15rem}
-.facts dt{font:400 .78rem var(--mono);color:var(--muted)}
-.facts dd{margin:0;font-size:.95rem}
-@media(min-width:860px){.about{grid-template-columns:1.6fr 1fr;gap:3rem}}
+/* ---------- Marquesina de tecnologías ---------- */
+.marquee{border-block:1px solid var(--line);padding:1.1rem 0;overflow:hidden;
+  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:2.6rem;width:max-content;animation:scroll 38s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track span{font:500 .95rem var(--mono);color:var(--muted);white-space:nowrap;display:flex;align-items:center;gap:.7rem}
+.track span::before{content:"";width:6px;height:6px;border-radius:2px;background:var(--grad);transform:rotate(45deg)}
+@keyframes scroll{to{transform:translateX(-50%)}}
 
-/* Filter */
-.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
-.chip{
-  font:500 .85rem var(--sans);color:var(--muted);
-  padding:.45rem .95rem;border-radius:999px;cursor:pointer;
-  border:1px solid var(--border);background:transparent;transition:all .2s;
-}
-.chip:hover{color:var(--text);border-color:var(--border-strong)}
-.chip[aria-pressed="true"]{color:var(--accent);border-color:rgba(56,189,248,.45);background:var(--accent-soft)}
+/* ---------- Secciones ---------- */
+section{padding:7rem 0 2rem}
+.eyebrow{font:500 .8rem var(--mono);color:var(--sky);letter-spacing:.14em;text-transform:uppercase;margin-bottom:.9rem;display:flex;align-items:center;gap:.7rem}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--sky)}
+h2{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.05;letter-spacing:-.035em;margin:0 0 1rem;font-weight:700}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 3rem}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
 
-/* Projects */
-.grid{display:grid;gap:1rem;grid-template-columns:1fr}
-@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
-.project{padding:1.5rem;display:flex;flex-direction:column;gap:.9rem;transition:border-color .25s,background .25s}
-.project:hover{border-color:rgba(56,189,248,.35);background:var(--surface-hover)}
-.project[hidden]{display:none}
-.project.featured{border-color:rgba(56,189,248,.28);background:linear-gradient(180deg,rgba(56,189,248,.06),var(--surface))}
-.project .btn{align-self:flex-start}
-.project .where{font:400 .78rem var(--mono);color:var(--accent)}
-.project h3{font-size:1.15rem;font-weight:600}
-.project p{margin:0;color:var(--muted);font-size:.95rem}
-.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.4rem}
-.tag{font:400 .74rem var(--mono);color:var(--muted);padding:.2rem .55rem;border:1px solid var(--border);border-radius:6px}
+/* Sobre mí */
+.about{display:grid;gap:2rem}
+@media(min-width:900px){.about{grid-template-columns:1.35fr 1fr;gap:3.5rem}}
+.about p{color:#c7c9d6;margin:0 0 1.1rem;font-size:1.06rem}
+.about p strong{color:var(--text)}
+.facts{display:grid;gap:.75rem;align-content:start}
+.fact{display:flex;justify-content:space-between;gap:1rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.02)}
+.fact dt{font:400 .8rem var(--mono);color:var(--dim)}
+.fact dd{margin:0;text-align:right;font-size:.95rem}
 
-/* Skills */
-.skills{display:grid;gap:1rem;grid-template-columns:1fr}
+/* ---------- Proyectos (bento) ---------- */
+.bento{display:grid;gap:1.1rem}
+@media(min-width:900px){.bento{grid-template-columns:repeat(6,1fr)}.span4{grid-column:span 4}.span3{grid-column:span 3}.span2{grid-column:span 2}}
+.card{position:relative;border-radius:var(--r);border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012));
+  overflow:hidden;transition:border-color .3s,transform .5s var(--ease);isolation:isolate}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .4s;
+  background:radial-gradient(420px circle at var(--x,50%) var(--y,50%),rgba(56,189,248,.12),transparent 50%)}
+.card:hover{border-color:var(--line2)}
+.card:hover::after{opacity:1}
+.card .body{padding:1.6rem 1.6rem 1.7rem;display:flex;flex-direction:column;gap:.75rem;height:100%}
+.where{font:400 .76rem var(--mono);color:var(--sky)}
+.card h3{margin:0;font-size:1.35rem;letter-spacing:-.02em;line-height:1.2}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem}
+.tag{font:400 .72rem var(--mono);color:#b6b8c8;padding:.25rem .6rem;border:1px solid var(--line);border-radius:7px;background:rgba(255,255,255,.02)}
+.card .link{display:inline-flex;align-items:center;gap:.4rem;font:500 .85rem var(--mono);color:var(--text);margin-top:.3rem;align-self:flex-start}
+.card .link:hover{color:var(--sky)}
+.badge{position:absolute;top:1rem;right:1rem;font:500 .7rem var(--mono);padding:.25rem .6rem;border-radius:999px;color:#06070b;background:var(--grad)}
+
+/* Visuales de cada proyecto */
+.viz{height:190px;border-bottom:1px solid var(--line);position:relative;overflow:hidden;background:rgba(0,0,0,.25)}
+.viz.dash{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;padding:1.1rem}
+.kpi{border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;background:rgba(255,255,255,.03)}
+.kpi small{display:block;font:400 .62rem var(--mono);color:var(--dim)}
+.kpi b{font:700 1.05rem var(--sans)}
+.bars{grid-column:1/-1;display:flex;align-items:flex-end;gap:6px;height:82px;padding:.4rem .2rem 0}
+.bars i{flex:1;border-radius:5px 5px 2px 2px;background:linear-gradient(180deg,var(--violet),rgba(56,189,248,.35));height:var(--h);transform:scaleY(0);transform-origin:bottom;transition:transform 1s var(--ease)}
+.in .bars i{transform:scaleY(1)}
+.viz.map{background:radial-gradient(circle at 30% 40%,rgba(56,189,248,.12),transparent 50%),#07090f}
+.viz.map svg{position:absolute;inset:0;width:100%;height:100%}
+.ping{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--c,#38bdf8);box-shadow:0 0 12px var(--c,#38bdf8)}
+.ping::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid var(--c,#38bdf8);animation:ring 2.4s var(--ease) infinite;animation-delay:var(--d,0s)}
+@keyframes ring{from{transform:scale(.4);opacity:1}to{transform:scale(2.6);opacity:0}}
+.viz.table{padding:1rem 1.1rem;font:400 .72rem var(--mono);color:var(--muted)}
+.row{display:grid;grid-template-columns:1.4fr 1fr .9fr;gap:.6rem;padding:.48rem .2rem;border-bottom:1px dashed var(--line)}
+.row.h{color:var(--dim);border-bottom-style:solid}
+.ok{color:var(--green)}.due{color:#fbbf24}
+.viz.chart svg{position:absolute;inset:0;width:100%;height:100%}
+.draw{stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2.2s var(--ease)}
+.in .draw{stroke-dashoffset:0}
+.gauge{position:absolute;right:1rem;top:1rem;font:500 .72rem var(--mono);color:var(--muted);padding:.35rem .6rem;border:1px solid var(--line);border-radius:8px;background:rgba(0,0,0,.4)}
+.gauge b{color:var(--sky)}
+
+/* ---------- Trayectoria ---------- */
+.timeline{position:relative;padding-left:2rem;display:grid;gap:2.2rem}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:1px;background:var(--line)}
+.tl-fill{position:absolute;left:6px;top:6px;width:1px;height:calc(100% - 12px);background:var(--grad);transform-origin:top;transform:scaleY(var(--p,0))}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-2rem;top:.45rem;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--violet);box-shadow:0 0 0 4px rgba(167,139,250,.12)}
+.tl-item .when{font:400 .78rem var(--mono);color:var(--dim)}
+.tl-item h3{margin:.25rem 0 .35rem;font-size:1.15rem}
+.tl-item h3 span{color:var(--muted);font-weight:500}
+.tl-item p{margin:0;color:var(--muted);max-width:70ch}
+
+/* ---------- Habilidades ---------- */
+.skills{display:grid;gap:1.1rem}
 @media(min-width:760px){.skills{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1060px){.skills{grid-template-columns:repeat(4,1fr)}}
 .skill{padding:1.5rem}
-.skill h3{font-size:1rem;font-weight:600;margin-bottom:1rem}
-.pills{display:flex;flex-wrap:wrap;gap:.45rem;margin:0;padding:0;list-style:none}
-.pills li{font-size:.85rem;padding:.3rem .7rem;border:1px solid var(--border);border-radius:8px;background:rgba(255,255,255,.02)}
-.certs{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
-.certs li{font-size:.92rem;padding-left:1rem;border-left:2px solid rgba(56,189,248,.4)}
-.certs small{display:block;color:var(--muted);font-size:.82rem}
+.skill h3{margin:0 0 1rem;font-size:1rem;display:flex;align-items:center;gap:.6rem}
+.skill h3 i{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(255,255,255,.05);border:1px solid var(--line);font-style:normal;font-size:.95rem}
+.pills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.pills li{font-size:.85rem;padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.025);transition:border-color .2s,color .2s}
+.pills li:hover{border-color:rgba(56,189,248,.5);color:#fff}
+.certs{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.certs li{font-size:.9rem;padding-left:.9rem;border-left:2px solid var(--violet)}
+.certs small{display:block;color:var(--dim);font-size:.78rem}
 
-/* Contact */
-.contact{padding:2.2rem;text-align:left}
-.contact h2{margin-bottom:.5rem}
-.contact p{color:var(--muted);margin:0 0 1.6rem;max-width:56ch}
-.contact .mail{font:500 1rem var(--mono);color:var(--accent);word-break:break-all}
-footer{padding:3rem 0 3.5rem;color:var(--muted);font-size:.85rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;border-top:1px solid var(--border);padding-top:1.5rem}
+/* ---------- Contacto ---------- */
+.contact{position:relative;text-align:center;padding:4.5rem 1.5rem;border-radius:28px;border:1px solid var(--line2);overflow:hidden;isolation:isolate}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px circle at 50% 0%,rgba(124,58,237,.35),transparent 60%),radial-gradient(500px circle at 50% 120%,rgba(56,189,248,.25),transparent 60%)}
+.contact h2{font-size:clamp(2.2rem,5.5vw,4rem)}
+.contact p{color:var(--muted);max-width:52ch;margin:0 auto 2.2rem}
+.contact .cta{justify-content:center}
+.mail{display:inline-block;margin-top:1.8rem;font:500 1rem var(--mono);color:var(--muted);border-bottom:1px dashed var(--line2)}
+.mail:hover{color:var(--sky)}
 
-/* Toast */
-.toast{
-  position:fixed;left:50%;bottom:1.6rem;z-index:100;
-  transform:translate(-50%,20px);opacity:0;pointer-events:none;
-  background:#0f172a;border:1px solid rgba(56,189,248,.45);color:var(--text);
-  padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
-  box-shadow:0 10px 30px rgba(0,0,0,.5);
-  transition:opacity .25s,transform .25s;
-}
+footer{padding:3rem 0 2.5rem;color:var(--dim);font:400 .8rem var(--mono)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+
+.toast{position:fixed;left:50%;bottom:1.6rem;z-index:100;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0f1020;border:1px solid rgba(167,139,250,.5);padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;transition:opacity .25s,transform .25s}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
-/* Reveal */
-.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.js .reveal.in{opacity:1;transform:none}
+@media(max-width:600px){.term pre{font-size:.74rem}.fact{flex-direction:column;gap:.2rem}.fact dd{text-align:left}.nav{padding-left:.8rem}.hero{padding-top:6.5rem}.status{font-size:.72rem}}
 @media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
-  .js .reveal{opacity:1;transform:none;transition:none}
-  .status i{animation:none}
+  .reveal,.fade,.hero h1 .line span{opacity:1;transform:none}
+  .bars i{transform:none}.draw{stroke-dashoffset:0}
 }
 </style>
 </head>
 <body>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="spot" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
 
-<header class="nav">
-  <div class="wrap">
-    <a href="#inicio" class="brand" aria-label="Ir al inicio"><i></i>carlos.torres</a>
-    <nav class="links" aria-label="Secciones">
-      <a href="#sobre-mi">Sobre mí</a>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#habilidades">Habilidades</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-    <a class="btn small primary" href="#contacto">Hablemos</a>
-  </div>
+<header class="nav" id="nav">
+  <a href="#inicio" class="brand" aria-label="Ir al inicio"><span class="logo">CT</span>carlos.torres</a>
+  <nav class="links" aria-label="Secciones">
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#trayectoria">Trayectoria</a>
+    <a href="#habilidades">Habilidades</a>
+  </nav>
+  <a class="btn sm primary magnetic" href="#contacto">Hablemos</a>
 </header>
 
 <main id="inicio">
@@ -190,51 +270,59 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
   <!-- HERO -->
   <section class="hero">
     <div class="wrap">
-      <span class="status"><i></i>Disponible para trabajo remoto o híbrido</span>
-      <h1>Carlos Abraham Torres Alvarez</h1>
-      <p class="role">Desarrollador Full-Stack Jr · TypeScript, React, Next.js y Node.js.
-        <span>Construyo aplicaciones web de punta a punta: interfaz, API, base de datos y despliegue.</span></p>
-      <p class="loc">Cuautitlán Izcalli, Estado de México, México</p>
-      <div class="cta">
-        <a class="btn primary" target="_blank" rel="noopener"
-           href="https://wa.me/525561156521?text=Hola%20Carlos%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20platicar%20contigo.">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 3 1.2 3 .8 3.6.8.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>
-          Escribir por WhatsApp
-        </a>
-        <a class="btn" href="./CV_Carlos_Torres.pdf" download>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>
-          Descargar CV
-        </a>
-        <button class="btn" type="button" id="copyMail" data-email="abrahamt082@gmail.com">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
-          Copiar correo
-        </button>
+      <div>
+        <span class="status fade"><i></i>Disponible · remoto o híbrido (CDMX / Edomex)</span>
+        <h1><span class="line"><span>Carlos Abraham</span></span><span class="line"><span class="grad">Torres Alvarez</span></span></h1>
+        <p class="roles fade d1"><b id="role">Desarrollador Full-Stack Jr</b><span class="caret" aria-hidden="true"></span></p>
+        <p class="lead fade d2">Construyo aplicaciones web de punta a punta con TypeScript: interfaz en React y Next.js, API en Node.js y base de datos relacional. Fundador de Nexo Digital MX.</p>
+        <div class="cta fade d3">
+          <a class="btn primary magnetic" href="#proyectos">Ver proyectos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <a class="btn magnetic" href="./CV_Carlos_Torres.pdf" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>Descargar CV</a>
+          <a class="btn magnetic" target="_blank" rel="noopener" href="https://wa.me/525561156521?text=Hola%20Carlos%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20platicar%20contigo.">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 3 1.2 3 .8 3.6.8.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>WhatsApp</a>
+        </div>
+        <div class="meta fade d4">
+          <a href="https://www.linkedin.com/in/carlos-abraham-torres-alvarez-292b0b311" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/abraham-src" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="mailto:abrahamt082@gmail.com">abrahamt082@gmail.com</a>
+          <span>Cuautitlán Izcalli, MX</span>
+        </div>
       </div>
-      <div class="social">
-        <a href="https://www.linkedin.com/in/carlos-abraham-torres-alvarez-292b0b311" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/abraham-src" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:abrahamt082@gmail.com">abrahamt082@gmail.com</a>
-        <a href="tel:+525561156521">+52 55 6115 6521</a>
+
+      <div class="term fade d5" id="term" aria-label="Resumen de perfil en formato de código">
+        <div class="term-bar"><i style="background:#f87171"></i><i style="background:#fbbf24"></i><i style="background:#4ade80"></i><span>perfil.ts</span></div>
+        <pre id="code" aria-hidden="true"></pre>
       </div>
     </div>
   </section>
 
+  <!-- MARQUESINA -->
+  <div class="marquee" aria-label="Tecnologías">
+    <div class="track">
+      <span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Fastify</span><span>PostgreSQL</span><span>Prisma</span><span>Tailwind CSS</span><span>Docker</span><span>WebSockets</span><span>Supabase</span><span>Playwright</span><span>SQL Server</span><span>MySQL</span>
+      <span aria-hidden="true">TypeScript</span><span aria-hidden="true">React</span><span aria-hidden="true">Next.js</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">Fastify</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">Prisma</span><span aria-hidden="true">Tailwind CSS</span><span aria-hidden="true">Docker</span><span aria-hidden="true">WebSockets</span><span aria-hidden="true">Supabase</span><span aria-hidden="true">Playwright</span><span aria-hidden="true">SQL Server</span><span aria-hidden="true">MySQL</span>
+    </div>
+  </div>
+
   <!-- SOBRE MÍ -->
   <section id="sobre-mi">
-    <div class="wrap reveal">
-      <h2>Sobre mí</h2>
+    <div class="wrap">
+      <div class="eyebrow reveal">Sobre mí</div>
       <div class="about">
-        <div>
-          <p>Soy Técnico en Programación y estudio Ingeniería en Sistemas Computacionales. Desarrollo aplicaciones web completas con TypeScript: interfaces en React y Next.js, APIs en Node.js (Fastify) y bases de datos relacionales con PostgreSQL, SQL Server y MySQL.</p>
-          <p>Fundé Nexo Digital MX, donde diseño y programo software para negocios locales, y desarrollé en equipo SIMU · CDMX, una plataforma de monitoreo urbano en tiempo real para HACKATEC 2026. Antes desarrollé e implementé un sistema de cobro municipal para el Ayuntamiento de Cuautitlán Izcalli, por el que recibí un reconocimiento institucional.</p>
-          <p>Mi experiencia en ventas y atención al cliente me ayuda a entender qué necesita el usuario antes de escribir código.</p>
+        <div class="reveal">
+          <h2>Código que resuelve <span class="grad">problemas reales.</span></h2>
+          <p>Soy <strong>Técnico en Programación</strong> y estudio <strong>Ingeniería en Sistemas Computacionales</strong> en el TESCI, donde además soy Representante de Carrera.</p>
+          <p>Fundé <strong>Nexo Digital MX</strong>, donde diseño y programo software para negocios. Desarrollé en equipo <strong>SIMU · CDMX</strong>, una plataforma de monitoreo urbano en tiempo real para HACKATEC 2026, y antes implementé un <strong>sistema de cobro municipal</strong> para el Ayuntamiento de Cuautitlán Izcalli, por el que recibí un reconocimiento institucional.</p>
+          <p>Vengo también de ventas y atención al cliente: sé escuchar qué necesita el usuario antes de escribir una línea de código.</p>
         </div>
-        <dl class="card facts">
-          <div><dt>Busco</dt><dd>Desarrollador Jr · Full-Stack, Frontend o Backend</dd></div>
-          <div><dt>Stack principal</dt><dd>TypeScript · React · Next.js · Node.js · SQL</dd></div>
-          <div><dt>Ubicación</dt><dd>Cuautitlán Izcalli, Edo. de México</dd></div>
-          <div><dt>Modalidad</dt><dd>Remoto o híbrido (CDMX / Edomex)</dd></div>
-          <div><dt>Idiomas</dt><dd>Español nativo, inglés B1 (certificado)</dd></div>
+        <dl class="facts reveal">
+          <div class="fact"><dt>Busco</dt><dd>Desarrollador Jr · Full-Stack, Frontend o Backend</dd></div>
+          <div class="fact"><dt>Stack</dt><dd>TypeScript · React · Next.js · Node.js · SQL</dd></div>
+          <div class="fact"><dt>Modalidad</dt><dd>Remoto o híbrido</dd></div>
+          <div class="fact"><dt>Ubicación</dt><dd>Cuautitlán Izcalli, Edo. Méx.</dd></div>
+          <div class="fact"><dt>Idiomas</dt><dd>Español nativo · Inglés B1</dd></div>
         </dl>
       </div>
     </div>
@@ -242,118 +330,163 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 
   <!-- PROYECTOS -->
   <section id="proyectos">
-    <div class="wrap reveal">
-      <h2>Proyectos y experiencia</h2>
-      <p class="lead">Aplicaciones web, proyectos en equipo y sistemas IoT que resuelven problemas reales.</p>
+    <div class="wrap">
+      <div class="eyebrow reveal">Proyectos</div>
+      <h2 class="reveal">Lo que he <span class="grad">construido.</span></h2>
+      <p class="sub reveal">Desde plataformas en tiempo real hasta sistemas administrativos que usa gente de verdad.</p>
 
-      <div class="filters" role="group" aria-label="Filtrar proyectos">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">Todos</button>
-        <button class="chip" type="button" data-filter="web" aria-pressed="false">Desarrollo web</button>
-        <button class="chip" type="button" data-filter="tech" aria-pressed="false">IoT y datos</button>
-        <button class="chip" type="button" data-filter="sales" aria-pressed="false">Experiencia con clientes</button>
+      <div class="bento">
+        <article class="card span4 reveal">
+          <div class="viz map" aria-hidden="true">
+            <svg viewBox="0 0 600 190" preserveAspectRatio="none">
+              <g stroke="rgba(148,163,184,.18)" fill="none">
+                <path d="M0 60 Q150 40 300 80 T600 60"/><path d="M0 130 Q200 110 320 140 T600 120"/>
+                <path d="M120 0 Q140 90 110 190"/><path d="M330 0 Q300 100 350 190"/><path d="M480 0 Q500 80 470 190"/>
+              </g>
+              <path class="draw" d="M40 160 L120 120 L210 132 L300 80 L390 98 L470 50 L560 70" stroke="url(#gm)" stroke-width="2.5" fill="none"/>
+              <defs><linearGradient id="gm"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+            </svg>
+            <span class="ping" style="left:20%;top:62%"></span>
+            <span class="ping" style="left:50%;top:40%;--c:#a78bfa;--d:.6s"></span>
+            <span class="ping" style="left:78%;top:26%;--c:#f87171;--d:1.2s"></span>
+            <span class="ping" style="left:65%;top:68%;--c:#4ade80;--d:1.8s"></span>
+            <span class="gauge">incidencias en vivo · <b>12 capas</b></span>
+          </div>
+          <div class="body">
+            <span class="where">HACKATEC 2026 · Proyecto en equipo</span>
+            <h3>SIMU · CDMX</h3>
+            <p>Plataforma de monitoreo urbano en tiempo real: mapa 3D con 12 capas, motor de reglas, autenticación por roles y actualizaciones en vivo. Monorepo con frontend, API, simulador de sensores y servicio de IA, con pruebas E2E.</p>
+            <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Fastify</span><span class="tag">Prisma</span><span class="tag">WebSockets</span><span class="tag">MapLibre</span><span class="tag">Docker</span><span class="tag">Playwright</span></div>
+            <a class="link" href="https://github.com/abraham-src/HACKATEC-2026" target="_blank" rel="noopener">Ver código ↗</a>
+          </div>
+        </article>
+
+        <article class="card span2 reveal">
+
+          <div class="viz dash" aria-hidden="true">
+            <div class="kpi"><small>por cobrar</small><b>$48k</b></div>
+            <div class="kpi"><small>cobrado</small><b class="grad">$31k</b></div>
+            <div class="kpi"><small>leads</small><b>27</b></div>
+            <span class="gauge" style="top:auto;bottom:.6rem;right:.8rem">vista demo</span><div class="bars"><i style="--h:38%"></i><i style="--h:62%"></i><i style="--h:45%"></i><i style="--h:80%"></i><i style="--h:56%"></i><i style="--h:92%"></i><i style="--h:70%"></i></div>
+          </div>
+          <div class="body">
+            <span class="where">Nexo Digital MX · 2026</span>
+            <h3>Nexo Digital MX y CobraBot</h3>
+            <p>Plataforma de mi empresa de software, CRM de prospectos y sistema de cobranza por WhatsApp con API REST, importación CSV y publicación automática en Facebook vía Graph API.</p>
+            <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">Meta API</span></div>
+          </div>
+        </article>
+
+        <article class="card span3 reveal">
+          <div class="viz table" aria-hidden="true">
+            <div class="row h"><span>concepto</span><span>monto</span><span>estado</span></div>
+            <div class="row"><span>Agua · cta 10294</span><span>$1,240.00</span><span class="ok">pagado</span></div>
+            <div class="row"><span>Predial · cta 55810</span><span>$3,980.50</span><span class="due">pendiente</span></div>
+            <div class="row"><span>Multa · folio 7731</span><span>$860.00</span><span class="ok">pagado</span></div>
+            <div class="row"><span>Agua · cta 20417</span><span>$1,105.00</span><span class="ok">pagado</span></div>
+          </div>
+          <div class="body">
+            <span class="where">Ayuntamiento de Cuautitlán Izcalli / CECyTEM</span>
+            <h3>Sistema de Cobro Municipal</h3>
+            <p>Plataforma administrativa para el registro y cobro de agua, predial y multas, con base de datos relacional. Recibí un reconocimiento institucional por mi desempeño en el proyecto.</p>
+            <div class="tags"><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Modelado de datos</span></div>
+          </div>
+        </article>
+
+        <article class="card span3 reveal">
+          <div class="viz chart" aria-hidden="true">
+            <svg viewBox="0 0 600 190" preserveAspectRatio="none">
+              <path d="M0 150 H600 M0 100 H600 M0 50 H600" stroke="rgba(148,163,184,.12)"/>
+              <path d="M0 110 H600" stroke="rgba(248,113,113,.5)" stroke-dasharray="6 6"/>
+              <path class="draw" d="M0 140 C60 132 90 120 140 126 S230 150 280 120 S360 70 410 92 S500 132 600 118" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
+              <path class="draw" d="M0 90 C70 100 120 70 180 80 S280 40 340 58 S450 96 600 72" stroke="#a78bfa" stroke-width="2" fill="none" opacity=".8"/>
+            </svg>
+            <span class="gauge">temp. <b>4.2 °C</b> · puerta cerrada</span>
+          </div>
+          <div class="body">
+            <span class="where">InnovaTecNM</span>
+            <h3>IoT: cadena de frío y calidad del agua</h3>
+            <p>Monitoreo en tiempo real de transporte farmacéutico con sensores de temperatura, GPS, apertura de puertas y alertas automáticas, y un sistema de captura y análisis de datos de calidad del agua.</p>
+            <div class="tags"><span class="tag">IoT</span><span class="tag">Arduino</span><span class="tag">Sensores</span><span class="tag">GPS</span><span class="tag">Análisis de datos</span></div>
+          </div>
+        </article>
       </div>
+    </div>
+  </section>
 
-      <div class="grid" id="projects">
-        <article class="card project featured" data-cat="web">
-          <span class="where">Nexo Digital MX · Fundador y desarrollador · 2026</span>
-          <h3>Nexo Digital MX y CobraBot</h3>
-          <p>Plataforma web de mi empresa de software: sitio con catálogo de soluciones generado desde una sola fuente de datos, CRM de prospectos y CobraBot, un sistema de cobranza por WhatsApp con importación CSV, panel de indicadores y API REST protegida.</p>
-          <p>Automaticé la publicación en Facebook con la Graph API de Meta e imágenes generadas por código.</p>
-          <div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">Supabase / PostgreSQL</span><span class="tag">API REST</span><span class="tag">Meta Graph API</span></div>
-        </article>
-
-        <article class="card project featured" data-cat="web">
-          <span class="where">HACKATEC 2026 · Proyecto en equipo</span>
-          <h3>SIMU · CDMX, monitoreo urbano en tiempo real</h3>
-          <p>Plataforma para detectar y administrar incidencias de movilidad, seguridad e infraestructura: mapa 3D con 12 capas, motor de reglas, panel de control, autenticación por roles y actualizaciones en vivo. Monorepo con frontend, API, simulador de sensores y servicio de IA, con pruebas E2E.</p>
-          <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Fastify</span><span class="tag">Prisma</span><span class="tag">WebSockets</span><span class="tag">MapLibre</span><span class="tag">Docker</span><span class="tag">Playwright</span></div>
-          <a class="btn small" href="https://github.com/abraham-src/HACKATEC-2026" target="_blank" rel="noopener">Ver código</a>
-        </article>
-
-        <article class="card project" data-cat="web">
-          <span class="where">Ayuntamiento de Cuautitlán Izcalli / CECyTEM</span>
-          <h3>Sistema de Cobro Municipal</h3>
-          <p>Desarrollo e implementación de una plataforma administrativa para el registro y cobro de agua, predial y multas municipales, con su base de datos relacional. Obtuve un reconocimiento institucional del Ayuntamiento por mi desempeño en el proyecto.</p>
-          <div class="tags"><span class="tag">SQL Server / MySQL</span><span class="tag">Modelado de datos</span><span class="tag">Sistema administrativo</span></div>
-        </article>
-
-        <article class="card project" data-cat="tech">
-          <span class="where">InnovaTecNM</span>
-          <h3>Sistema Inteligente para la Cadena de Frío</h3>
-          <p>Desarrollo de software y hardware IoT para monitorear en tiempo real unidades de transporte farmacéutico: sensores de temperatura, geolocalización GPS, estado de apertura de puertas y alertas automatizadas.</p>
-          <div class="tags"><span class="tag">IoT</span><span class="tag">Sensores</span><span class="tag">GPS</span><span class="tag">Alertas</span></div>
-        </article>
-
-        <article class="card project" data-cat="tech">
-          <span class="where">InnovaTecNM</span>
-          <h3>Filtro de Agua Inteligente</h3>
-          <p>Desarrollo del sistema de monitoreo, captura y análisis de datos provenientes de sensores de calidad del agua en tiempo real.</p>
-          <div class="tags"><span class="tag">IoT</span><span class="tag">Análisis de datos</span><span class="tag">Sensores</span></div>
-        </article>
-
-        <article class="card project" data-cat="sales">
-          <span class="where">Sector automotriz y cafetería</span>
-          <h3>Ventas y atención al cliente</h3>
-          <p>Trato directo con clientes, ventas consultivas, operación de punto de venta y resolución de incidencias bajo presión. Me da ventaja para levantar requerimientos y explicar soluciones técnicas a personas no técnicas.</p>
-          <div class="tags"><span class="tag">Prospección</span><span class="tag">Ventas consultivas</span><span class="tag">Punto de venta</span><span class="tag">Arqueos de caja</span></div>
-        </article>
+  <!-- TRAYECTORIA -->
+  <section id="trayectoria">
+    <div class="wrap">
+      <div class="eyebrow reveal">Trayectoria</div>
+      <h2 class="reveal">Mi <span class="grad">camino.</span></h2>
+      <p class="sub reveal">Formación técnica, proyectos con impacto y experiencia directa con clientes.</p>
+      <div class="timeline" id="timeline">
+        <span class="tl-fill" aria-hidden="true"></span>
+        <div class="tl-item reveal">
+          <div class="when">2026 — actual</div>
+          <h3>Fundador y desarrollador full-stack <span>· Nexo Digital MX</span></h3>
+          <p>Diseño y desarrollo de la plataforma de la empresa, CobraBot (cobranza por WhatsApp), CRM de prospectos y automatización de redes con la Graph API de Meta.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="when">2026</div>
+          <h3>SIMU · CDMX <span>· HACKATEC 2026</span></h3>
+          <p>Plataforma de monitoreo urbano desarrollada en equipo: React, Fastify, Prisma, WebSockets, Docker y pruebas E2E con Playwright.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="when">En curso</div>
+          <h3>Ingeniería en Sistemas Computacionales <span>· TESCI</span></h3>
+          <p>Representante de Carrera. Proyectos IoT en InnovaTecNM: cadena de frío y filtro de agua inteligente.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="when">Formación técnica</div>
+          <h3>Técnico en Programación <span>· CECyTEM</span></h3>
+          <p>Desarrollo e implementación del Sistema de Cobro Municipal para el Ayuntamiento de Cuautitlán Izcalli, con reconocimiento institucional.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="when">Experiencia comercial</div>
+          <h3>Ventas y atención al cliente <span>· sector automotriz y cafetería</span></h3>
+          <p>Ventas consultivas, seguimiento de clientes, operación de punto de venta y resolución de incidencias bajo presión.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- HABILIDADES -->
   <section id="habilidades">
-    <div class="wrap reveal">
-      <h2>Habilidades y certificaciones</h2>
-      <p class="lead">Lo que uso para trabajar, organizado por área.</p>
+    <div class="wrap">
+      <div class="eyebrow reveal">Habilidades</div>
+      <h2 class="reveal">Mi <span class="grad">stack.</span></h2>
+      <p class="sub reveal">Herramientas que he usado en proyectos reales.</p>
       <div class="skills">
-        <div class="card skill">
-          <h3>Frontend</h3>
-          <ul class="pills">
-            <li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li>
-            <li>Tailwind CSS</li><li>HTML5 y CSS3</li><li>TanStack Query</li><li>Zustand</li>
-          </ul>
-        </div>
-        <div class="card skill">
-          <h3>Backend y datos</h3>
-          <ul class="pills">
-            <li>Node.js</li><li>Fastify</li><li>APIs REST</li><li>WebSockets</li>
-            <li>Prisma</li><li>PostgreSQL / Supabase</li><li>SQL Server</li><li>MySQL</li><li>Java</li>
-          </ul>
-        </div>
-        <div class="card skill">
-          <h3>Herramientas y otros</h3>
-          <ul class="pills">
-            <li>Git y GitHub</li><li>Docker</li><li>Playwright (E2E)</li><li>GitHub Pages</li>
-            <li>IoT y Arduino</li><li>Soporte técnico TI</li><li>Atención al cliente</li><li>Representante de Carrera (TESCI)</li>
-          </ul>
-        </div>
-        <div class="card skill">
-          <h3>Certificaciones e idiomas</h3>
+        <div class="card skill reveal"><h3><i>◧</i>Frontend</h3>
+          <ul class="pills"><li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>HTML y CSS</li><li>TanStack Query</li><li>Zustand</li></ul></div>
+        <div class="card skill reveal"><h3><i>⚙</i>Backend y datos</h3>
+          <ul class="pills"><li>Node.js</li><li>Fastify</li><li>APIs REST</li><li>WebSockets</li><li>Prisma</li><li>PostgreSQL</li><li>SQL Server</li><li>MySQL</li><li>Java</li></ul></div>
+        <div class="card skill reveal"><h3><i>⌘</i>Herramientas</h3>
+          <ul class="pills"><li>Git y GitHub</li><li>Docker</li><li>Playwright</li><li>Supabase</li><li>ESLint</li><li>IoT y Arduino</li><li>Soporte TI</li></ul></div>
+        <div class="card skill reveal"><h3><i>✦</i>Certificaciones</h3>
           <ul class="certs">
             <li>HTML5 Application Development<small>Certiport</small></li>
-            <li>EnglishScore Certificate, nivel B1 Intermediate<small>British Council</small></li>
-            <li>Reconocimiento institucional por desempeño en el Sistema de Cobro Municipal<small>Ayuntamiento de Cuautitlán Izcalli</small></li>
-          </ul>
-        </div>
+            <li>EnglishScore B1 Intermediate<small>British Council</small></li>
+            <li>Reconocimiento institucional<small>Ayuntamiento de Cuautitlán Izcalli</small></li>
+          </ul></div>
       </div>
     </div>
   </section>
 
   <!-- CONTACTO -->
   <section id="contacto">
-    <div class="wrap reveal">
-      <div class="card contact">
-        <h2>Hablemos</h2>
-        <p>¿Tu equipo busca un desarrollador junior con proyectos reales y ganas de aprender? Escríbeme y te comparto mi CV o una demo de mis proyectos.</p>
-        <p class="mono mail" style="margin-bottom:1.4rem">abrahamt082@gmail.com</p>
+    <div class="wrap">
+      <div class="contact reveal">
+        <div class="eyebrow" style="justify-content:center">Contacto</div>
+        <h2>¿Construimos algo <span class="grad">juntos?</span></h2>
+        <p>Busco mi siguiente reto como desarrollador junior. Si tu equipo necesita a alguien con proyectos reales y ganas de aprender, escríbeme.</p>
         <div class="cta">
-          <a class="btn primary" target="_blank" rel="noopener"
-             href="https://wa.me/525561156521?text=Hola%20Carlos%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20platicar%20contigo.">Escribir por WhatsApp</a>
-          <button class="btn" type="button" id="copyMail2" data-email="abrahamt082@gmail.com">Copiar correo</button>
-          <a class="btn" href="https://www.linkedin.com/in/carlos-abraham-torres-alvarez-292b0b311" target="_blank" rel="noopener">Ver LinkedIn</a>
-          <a class="btn" href="https://github.com/abraham-src" target="_blank" rel="noopener">Ver GitHub</a>
+          <a class="btn primary magnetic" target="_blank" rel="noopener" href="https://wa.me/525561156521?text=Hola%20Carlos%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20platicar%20contigo.">Escribir por WhatsApp</a>
+          <a class="btn magnetic" href="https://www.linkedin.com/in/carlos-abraham-torres-alvarez-292b0b311" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn magnetic" href="./CV_Carlos_Torres.pdf" download>Descargar CV</a>
         </div>
+        <button class="mail" type="button" id="copyMail" data-email="abrahamt082@gmail.com" style="background:none;border-top:0;border-left:0;border-right:0;cursor:pointer">abrahamt082@gmail.com · copiar</button>
       </div>
     </div>
   </section>
@@ -362,99 +495,143 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 <footer>
   <div class="wrap">
     <span>© <span id="year"></span> Carlos Abraham Torres Alvarez</span>
-    <span class="mono">Cuautitlán Izcalli, MX</span>
+    <span>Hecho a mano con HTML, CSS y JavaScript</span>
   </div>
 </footer>
 
-<div class="toast" id="toast" role="status" aria-live="polite">¡Correo copiado!</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function () {
   'use strict';
-  document.documentElement.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia('(pointer: fine)').matches;
   document.getElementById('year').textContent = new Date().getFullYear();
+  requestAnimationFrame(function () { document.body.classList.add('loaded'); });
 
-  /* Copiar correo + notificación */
-  var toast = document.getElementById('toast');
-  var toastTimer;
-  function showToast(msg) {
-    toast.textContent = msg;
-    toast.classList.add('show');
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  /* Código que se escribe solo en la terminal */
+  var code = [
+    ['c', '// perfil.ts\n'],
+    ['k', 'const '], ['p', 'carlos'], ['', ' = {\n'],
+    ['', '  rol: '], ['s', '"Desarrollador Full-Stack Jr"'], ['', ',\n'],
+    ['', '  stack: ['], ['s', '"TypeScript"'], ['', ', '], ['s', '"React"'], ['', ', '], ['s', '"Next.js"'], ['', ',\n'],
+    ['', '          '], ['s', '"Node.js"'], ['', ', '], ['s', '"SQL"'], ['', '],\n'],
+    ['', '  proyectos: '], ['n', '4'], ['', ',\n'],
+    ['', '  fundador: '], ['s', '"Nexo Digital MX"'], ['', ',\n'],
+    ['', '  ubicacion: '], ['s', '"Izcalli, MX"'], ['', ',\n'],
+    ['', '  disponible: '], ['k', 'true'], ['', ',\n'],
+    ['', '};\n\n'],
+    ['p', 'carlos'], ['', '.'], ['p', 'contratar'], ['', '(); '], ['c', '// 🚀']
+  ];
+  var pre = document.getElementById('code');
+  function esc(t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function full() { return code.map(function (c) { return c[0] ? '<span class="' + c[0] + '">' + esc(c[1]) + '</span>' : esc(c[1]); }).join(''); }
+  if (reduce) { pre.innerHTML = full(); }
+  else {
+    var seg = 0, ch = 0, html = '';
+    setTimeout(function type() {
+      if (seg >= code.length) { pre.innerHTML = html + '<span class="caret"></span>'; return; }
+      var c = code[seg]; ch++;
+      var part = esc(c[1].slice(0, ch));
+      pre.innerHTML = html + (c[0] ? '<span class="' + c[0] + '">' + part + '</span>' : part) + '<span class="caret"></span>';
+      if (ch >= c[1].length) { html += c[0] ? '<span class="' + c[0] + '">' + esc(c[1]) + '</span>' : esc(c[1]); seg++; ch = 0; }
+      setTimeout(type, c[1].charAt(ch - 1) === '\n' ? 90 : 18);
+    }, 900);
   }
-  function fallbackCopy(text) {
-    var ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('readonly', '');
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    var ok = false;
-    try { ok = document.execCommand('copy'); } catch (e) {}
-    document.body.removeChild(ta);
-    return ok;
-  }
-  function copyEmail(btn) {
-    var email = btn.getAttribute('data-email');
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(email).then(
-        function () { showToast('¡Correo copiado!'); },
-        function () { showToast(fallbackCopy(email) ? '¡Correo copiado!' : 'No se pudo copiar: ' + email); }
-      );
-    } else {
-      showToast(fallbackCopy(email) ? '¡Correo copiado!' : 'No se pudo copiar: ' + email);
-    }
-  }
-  ['copyMail', 'copyMail2'].forEach(function (id) {
-    var b = document.getElementById(id);
-    if (b) b.addEventListener('click', function () { copyEmail(b); });
-  });
 
-  /* Filtro de proyectos */
-  var chips = document.querySelectorAll('.chip');
-  var cards = document.querySelectorAll('#projects .project');
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      var f = chip.getAttribute('data-filter');
-      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
-      cards.forEach(function (card) {
-        card.hidden = !(f === 'all' || card.getAttribute('data-cat') === f);
-      });
-    });
-  });
+  /* Roles que se escriben y borran */
+  var roles = ['Desarrollador Full-Stack Jr', 'Frontend con React y Next.js', 'Backend con Node.js y SQL', 'Fundador de Nexo Digital MX'];
+  var roleEl = document.getElementById('role');
+  if (!reduce) {
+    var ri = 0, txt = roles[0], del = false;
+    setTimeout(function loop() {
+      if (!del) {
+        if (txt.length < roles[ri].length) { txt = roles[ri].slice(0, txt.length + 1); setTimeout(loop, 55); }
+        else { del = true; setTimeout(loop, 2200); }
+      } else {
+        if (txt.length > 0) { txt = txt.slice(0, -1); setTimeout(loop, 28); }
+        else { del = false; ri = (ri + 1) % roles.length; setTimeout(loop, 250); }
+      }
+      roleEl.textContent = txt;
+    }, 2600);
+  }
 
-  /* Aparición al hacer scroll */
-  var reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
+  /* Progreso de lectura, barra de navegación y línea de tiempo */
+  var bar = document.querySelector('.progress'), nav = document.getElementById('nav');
+  var tl = document.getElementById('timeline'), fill = tl.querySelector('.tl-fill');
+  var ticking = false;
+  function onScroll() {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0) + ')';
+    nav.classList.toggle('scrolled', h.scrollTop > 30);
+    var r = tl.getBoundingClientRect(), vh = window.innerHeight;
+    var p = Math.min(1, Math.max(0, (vh * 0.75 - r.top) / r.height));
+    fill.style.setProperty('--p', p);
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  onScroll();
+
+  /* Aparición escalonada al hacer scroll */
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        if (!e.isIntersecting) return;
+        var sibs = Array.prototype.filter.call(e.target.parentNode.children, function (n) { return n.classList.contains('reveal'); });
+        e.target.style.transitionDelay = Math.min(sibs.indexOf(e.target), 5) * 90 + 'ms';
+        e.target.classList.add('in'); io.unobserve(e.target);
       });
-    }, { threshold: 0.12 });
-    reveals.forEach(function (el) { io.observe(el); });
-  } else {
-    reveals.forEach(function (el) { el.classList.add('in'); });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  } else { items.forEach(function (el) { el.classList.add('in'); }); }
+
+  /* Efectos de puntero: luz que sigue al cursor, tarjetas con brillo, inclinación y botones magnéticos */
+  if (fine && !reduce) {
+    var root = document.documentElement;
+    window.addEventListener('pointermove', function (e) {
+      root.style.setProperty('--mx', e.clientX + 'px'); root.style.setProperty('--my', e.clientY + 'px');
+    }, { passive: true });
+    document.querySelectorAll('.card').forEach(function (card) {
+      card.addEventListener('pointermove', function (e) {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty('--x', (e.clientX - r.left) + 'px'); card.style.setProperty('--y', (e.clientY - r.top) + 'px');
+      });
+    });
+    var term = document.getElementById('term');
+    term.addEventListener('pointermove', function (e) {
+      var r = term.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      term.style.transform = 'perspective(900px) rotateY(' + (x * 8) + 'deg) rotateX(' + (-y * 8) + 'deg)';
+    });
+    term.addEventListener('pointerleave', function () { term.style.transform = ''; });
+    document.querySelectorAll('.magnetic').forEach(function (b) {
+      b.addEventListener('pointermove', function (e) {
+        var r = b.getBoundingClientRect();
+        b.style.transform = 'translate(' + (e.clientX - r.left - r.width / 2) * .18 + 'px,' + (e.clientY - r.top - r.height / 2) * .3 + 'px)';
+      });
+      b.addEventListener('pointerleave', function () { b.style.transform = ''; });
+    });
   }
 
-  /* Enlace activo en la barra de navegación */
-  var navLinks = document.querySelectorAll('.links a');
-  var sections = Array.prototype.map.call(navLinks, function (a) {
-    return document.querySelector(a.getAttribute('href'));
-  });
+  /* Enlace activo en la navegación */
+  var links = document.querySelectorAll('.links a');
   if ('IntersectionObserver' in window) {
     var spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting) {
-          navLinks.forEach(function (a) {
-            a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id);
-          });
-        }
+        if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
       });
-    }, { rootMargin: '-40% 0px -55% 0px' });
-    sections.forEach(function (s) { if (s) spy.observe(s); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
   }
+
+  /* Copiar correo */
+  var toast = document.getElementById('toast'), tt;
+  function show(m) { toast.textContent = m; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove('show'); }, 2200); }
+  document.getElementById('copyMail').addEventListener('click', function () {
+    var mail = this.getAttribute('data-email');
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(mail).then(function () { show('¡Correo copiado!'); }, function () { show(mail); });
+    else show(mail);
+  });
 })();
 </script>
 </body>
